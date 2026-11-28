@@ -1,1 +1,2 @@
 # binarysearchtrees
+Developed a custom data structures library in C# featuring both standard Binary Search Trees (BST) and self-balancing AVL Trees (AVLT). The larger purpose of this project was to solve a core performance problem in software and game development: standard search trees can become unbalanced and slow down significantly as data grows, so building an AVL tree from scratch ensures data stays organized and searchable at high speeds, similar to how database indexes and game engines manage large sets of objects.
